@@ -1,0 +1,143 @@
+{
+  "tickets": [
+    {
+      "id": "T001",
+      "complaint_id": "C2025-001",
+      "created_at": "2025-01-15T10:30:00+00:00",
+      "updated_at": "2025-01-15T14:45:00+00:00",
+      "customer": {
+        "name": "John Smith",
+        "b_number": "B1234567",
+        "contact_masked": "+27***1234",
+        "verified": true,
+        "region": "Gauteng",
+        "product": "LTE 50GB",
+        "locale": "en"
+      },
+      "channel": "chat",
+      "message": "I've been charged twice for my January bill - this is the third time this year!",
+      "category": "Billing",
+      "priority": "P1",
+      "status": "In_Progress",
+      "routing": {
+        "queue": "Billing",
+        "reason": "Applied rules: negative_sentiment_escalation, billing_error",
+        "rules_hit": ["negative_sentiment_escalation", "billing_error"],
+        "confidence": 0.9
+      },
+      "sla": {
+        "tta_deadline": "2025-01-15T11:00:00+00:00",
+        "ttr_deadline": "2025-01-16T10:30:00+00:00",
+        "breached": false
+      },
+      "history": [
+        {
+          "ts": "2025-01-15T10:30:00+00:00",
+          "event": "Ticket created via chat",
+          "by": "system",
+          "data": {"session_id": "sess_001"}
+        },
+        {
+          "ts": "2025-01-15T11:15:00+00:00",
+          "event": "Agent assigned and investigating duplicate charges",
+          "by": "agent",
+          "data": {"agent_id": "AG001"}
+        },
+        {
+          "ts": "2025-01-15T14:45:00+00:00",
+          "event": "Provisional credit of R299 applied pending investigation",
+          "by": "agent",
+          "data": {"credit_amount": 299.00}
+        }
+      ],
+      "sentiment": "negative"
+    },
+    {
+      "id": "T002",
+      "complaint_id": "C2025-002",
+      "created_at": "2025-01-16T09:15:00+00:00",
+      "updated_at": "2025-01-16T09:15:00+00:00",
+      "customer": {
+        "name": "Sarah Johnson",
+        "b_number": "B7654321",
+        "contact_masked": "sar***@mail.com",
+        "verified": true,
+        "region": "Western Cape",
+        "product": "Mobile Unlimited",
+        "locale": "en"
+      },
+      "channel": "web",
+      "message": "My new SIM card isn't working at all, no signal",
+      "category": "Provisioning",
+      "priority": "P2",
+      "status": "New",
+      "routing": {
+        "queue": "Provisioning",
+        "reason": "Standard routing: Provisioning → Provisioning",
+        "rules_hit": ["standard_routing"],
+        "confidence": 0.8
+      },
+      "sla": {
+        "tta_deadline": "2025-01-16T13:15:00+00:00",
+        "ttr_deadline": "2025-01-18T09:15:00+00:00",
+        "breached": false
+      },
+      "history": [
+        {
+          "ts": "2025-01-16T09:15:00+00:00",
+          "event": "Ticket created via web form",
+          "by": "system",
+          "data": {"form_id": "web_001"}
+        }
+      ],
+      "sentiment": "neutral"
+    },
+    {
+      "id": "T003",
+      "complaint_id": "C2025-003",
+      "created_at": "2025-01-16T16:20:00+00:00",
+      "updated_at": "2025-01-16T16:22:00+00:00",
+      "customer": {
+        "name": "Mike Chen",
+        "b_number": "B9876543",
+        "contact_masked": "+27***9876",
+        "verified": true,
+        "region": "KwaZulu-Natal",
+        "product": "Fibre 200Mbps",
+        "locale": "en"
+      },
+      "channel": "chat",
+      "message": "My fibre has a red LOS light and no internet since this morning",
+      "category": "Network",
+      "priority": "P1",
+      "status": "Resolved",
+      "routing": {
+        "queue": "Network",
+        "reason": "Applied rules: service_down, fibre_specialized",
+        "rules_hit": ["service_down", "fibre_specialized"],
+        "confidence": 0.92
+      },
+      "sla": {
+        "tta_deadline": "2025-01-16T16:50:00+00:00",
+        "ttr_deadline": "2025-01-17T16:20:00+00:00",
+        "breached": false
+      },
+      "history": [
+        {
+          "ts": "2025-01-16T16:20:00+00:00",
+          "event": "Ticket created via chat",
+          "by": "system",
+          "data": {"session_id": "sess_003"}
+        },
+        {
+          "ts": "2025-01-16T16:22:00+00:00",
+          "event": "Tier-1 Auto-Resolution: Fibre LOS troubleshooting completed",
+          "by": "bot",
+          "reason_code": "Tier1_Resolved",
+          "data": {"pattern_id": "fibre_los_light"}
+        }
+      ],
+      "sentiment": "neutral"
+    }
+  ]
+}

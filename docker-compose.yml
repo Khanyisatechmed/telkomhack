@@ -1,0 +1,35 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: ./apps/backend
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      - APP_ENV=dev
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+    volumes:
+      - ./apps/backend:/app
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    restart: unless-stopped
+
+  # Optional: Add a simple nginx proxy for frontend serving in production
+  # frontend:
+  #   image: nginx:alpine
+  #   ports:
+  #     - "80:80"
+  #   volumes:
+  #     - ./apps/frontend/build/web:/usr/share/nginx/html
+  #   depends_on:
+  #     - backend
+
+networks:
+  default:
+    driver: bridge

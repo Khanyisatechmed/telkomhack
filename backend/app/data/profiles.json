@@ -1,0 +1,147 @@
+{
+  "B1234567": {
+    "b_number": "B1234567",
+    "name": "Khanyisa Mokgolobtho",
+    "verified": true,
+    "region": "Gauteng",
+    "locale": "en",
+    "products": [
+      {
+        "type": "LTE",
+        "id": "LTE001",
+        "plan": "50GB Unlimited",
+        "status": "active"
+      },
+      {
+        "type": "Fibre",
+        "id": "FBR001",
+        "plan": "100Mbps Home",
+        "status": "active"
+      }
+    ],
+    "billing": {
+      "balance": -150.50,
+      "last_invoice": "2025-01-15",
+      "status": "overdue"
+    },
+    "network": {
+      "recent_outages": [
+        {
+          "region": "Gauteng",
+          "start": "2025-01-20T14:00:00Z",
+          "eta": "2025-01-20T18:00:00Z"
+        }
+      ]
+    },
+    "history": [
+      {
+        "complaint_id": "C001",
+        "category": "Billing",
+        "status": "Resolved",
+        "ttr_hours": 12.5
+      },
+      {
+        "complaint_id": "C002",
+        "category": "Network",
+        "status": "Resolved",
+        "ttr_hours": 4.2
+      }
+    ],
+    "sentiment_trend": [
+      {
+        "ts": "2025-01-15T10:00:00Z",
+        "label": "neg",
+        "score": -0.7
+      },
+      {
+        "ts": "2025-01-16T10:00:00Z",
+        "label": "neu",
+        "score": 0.1
+      }
+    ],
+    "consent_flags": {
+      "msg_updates": true
+    }
+  },
+  "B7654321": {
+    "b_number": "B7654321",
+    "name": "Sarah Johnson",
+    "verified": true,
+    "region": "Western Cape",
+    "locale": "en",
+    "products": [
+      {
+        "type": "Mobile",
+        "id": "MOB001",
+        "plan": "Unlimited Talk & SMS",
+        "status": "active"
+      }
+    ],
+    "billing": {
+      "balance": 45.00,
+      "last_invoice": "2025-01-10",
+      "status": "paid"
+    },
+    "network": {
+      "recent_outages": []
+    },
+    "history": [
+      {
+        "complaint_id": "C003",
+        "category": "Provisioning",
+        "status": "Resolved",
+        "ttr_hours": 24.0
+      }
+    ],
+    "sentiment_trend": [
+      {
+        "ts": "2025-01-10T15:00:00Z",
+        "label": "pos",
+        "score": 0.8
+      }
+    ],
+    "consent_flags": {
+      "msg_updates": false
+    }
+  },
+  "B9876543": {
+    "b_number": "B9876543",
+    "name": "Mike Chen",
+    "verified": true,
+    "region": "KwaZulu-Natal",
+    "locale": "en",
+    "products": [
+      {
+        "type": "Fibre",
+        "id": "FBR002",
+        "plan": "200Mbps Business",
+        "status": "active"
+      },
+      {
+        "type": "LTE",
+        "id": "LTE002",
+        "plan": "20GB Backup",
+        "status": "active"
+      }
+    ],
+    "billing": {
+      "balance": 0.00,
+      "last_invoice": "2025-01-12",
+      "status": "paid"
+    },
+    "network": {
+      "recent_outages": []
+    },
+    "history": [],
+    "sentiment_trend": [
+      {
+        "ts": "2025-01-12T09:00:00Z",
+        "label": "neu",
+        "score": 0.0
+      }
+    ],
+    "consent_flags": {
+      "msg_updates": true
+    }
+  }
+}

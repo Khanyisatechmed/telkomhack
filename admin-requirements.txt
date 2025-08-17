@@ -1,0 +1,11 @@
+# Streamlit Admin Dashboard Requirements
+streamlit
+pandas
+plotly
+requests
+numpy
+
+# Optional: Enhanced features
+streamlit-option-menu
+streamlit-aggrid
+streamlit-authenticator

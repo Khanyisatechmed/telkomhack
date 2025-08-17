@@ -1,0 +1,79 @@
+{
+  "patterns": [
+    {
+      "id": "lte_red_light",
+      "match_keywords": ["red light", "lte", "modem", "router", "blinking red"],
+      "intent": "Network",
+      "confidence": 0.9,
+      "playbook": [
+        "Check that all cables are properly connected to your LTE modem",
+        "Unplug the power cable for 30 seconds, then plug it back in",
+        "Wait 2-3 minutes for the modem to fully restart",
+        "Check if the red light has changed to blue or green",
+        "If the light is still red, check for network outages in your area"
+      ],
+      "customer_copy": "I can help you with your LTE modem's red light. Let's try these troubleshooting steps that usually resolve this issue:",
+      "resolution_text": "LTE modem connectivity restored via standard restart procedure"
+    },
+    {
+      "id": "double_billing",
+      "match_keywords": ["double bill", "charged twice", "duplicate charge", "billed twice"],
+      "intent": "Billing",
+      "confidence": 0.85,
+      "playbook": [
+        "Verify the account holder's identity and recent billing history",
+        "Check for duplicate transactions in the billing system",
+        "Review payment methods for potential duplicate charges",
+        "Process immediate provisional credit if duplicate confirmed",
+        "Schedule follow-up to ensure credit is properly applied"
+      ],
+      "customer_copy": "I understand you've been charged twice - this is definitely not acceptable. Let me help you resolve this billing error right away:",
+      "resolution_text": "Duplicate billing resolved with provisional credit applied"
+    },
+    {
+      "id": "sim_not_provisioned",
+      "match_keywords": ["sim not working", "sim card", "not provisioned", "activation", "new sim"],
+      "intent": "Provisioning",
+      "confidence": 0.8,
+      "playbook": [
+        "Verify the SIM card serial number and account details",
+        "Check provisioning status in the system",
+        "Re-trigger SIM activation if needed",
+        "Guide customer through device restart process",
+        "Confirm network registration and data connectivity"
+      ],
+      "customer_copy": "I'll help you get your SIM card activated and working. Let's go through the activation process step by step:",
+      "resolution_text": "SIM card successfully provisioned and activated"
+    },
+    {
+      "id": "fibre_los_light",
+      "match_keywords": ["fibre", "los light", "loss of signal", "orange light", "no internet"],
+      "intent": "Network",
+      "confidence": 0.88,
+      "playbook": [
+        "Check that the fibre cable is properly connected to the ONT",
+        "Inspect the fibre cable for any visible damage or bends",
+        "Ensure the power adapter is securely connected to the ONT",
+        "Restart the ONT by unplugging power for 1 minute",
+        "Check if LOS light turns off after restart - if not, schedule technician"
+      ],
+      "customer_copy": "I see you're having fibre connectivity issues with a loss of signal. Let's troubleshoot this together:",
+      "resolution_text": "Fibre LOS issue resolved via ONT restart and cable check"
+    },
+    {
+      "id": "speed_issues",
+      "match_keywords": ["slow internet", "speed", "slow connection", "bandwidth"],
+      "intent": "Network",
+      "confidence": 0.75,
+      "playbook": [
+        "Run a speed test to measure current speeds",
+        "Check for network congestion in your area",
+        "Restart your router and modem",
+        "Test wired vs wireless connection speeds",
+        "Check for background applications using bandwidth"
+      ],
+      "customer_copy": "I'll help you troubleshoot the slow internet speeds. Let's check a few things to identify the cause:",
+      "resolution_text": "Internet speed issues resolved through optimization steps"
+    }
+  ]
+}
